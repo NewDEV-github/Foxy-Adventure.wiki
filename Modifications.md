@@ -50,10 +50,26 @@ pck_files=["data1/data1.pck", "maindata.pck"])
 * `enabled` this value is set by game and means that whether mod is enabled or not. If not, mod content won't be loaded
 * `main_script_file` contains information about path to main script file of the modification. That file tells game that modification adds new characters/stages etc.
 
+Don't worry I'm planning Godot Extension for creating that file inside editor etc.
+
 ***
 
 ### Main Script file - what's that?!
 This is script that's being executed by game after loading all .pick files of the modification.
-It has its own syntax with 3 MUST-HAVE functions. If you won't include them, mod will crash and game will do also.
+It has its own syntax with 2 MUST-HAVE functions. If you won't include them, mod will crash and game will do also. If you have those functions you can code that script as you want to
 ```gdscript
-func
+extends Node
+func add_characters():
+    Globals.add_character("chname")
+func add_stages():
+    Globals.add_custom_world("lel")
+```
+
+***
+
+### Main Script file syntax
+
+`Globals.add_character("chname")` tells game to add file at: `res://Scenes/Characters/chname.tscn` to the characters list so the character will be able to be selected from menu while starting new game.
+Path has `res://Scenes/Characters/` prefix and argument in the `Globals.add_character()` must match base file name and it will be displayed as an character's name in the list while creating new save.
+
+**Note: If you will try to load save that uses character from the modification and you have that modification uninstalled or disabled, game will crash**
