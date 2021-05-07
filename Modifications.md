@@ -2,7 +2,7 @@
 
 
 ### What's required to make modifications?
-You only need for now [Godot Engine](https://godotengine.org)
+You only need for now [Godot Engine](https://godotengine.org).  
 More informations will be specified later
 
 ***
