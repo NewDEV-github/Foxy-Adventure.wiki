@@ -3,7 +3,8 @@
 
 ### What's required to make modifications?
 You only need for now [Godot Engine](https://godotengine.org).  
-More informations will be specified later
+There is also plugin that helps you with creating .cfg files for the game. More information is shown below
+[Download plugin here](https://github.com/NewDEV-github/FoxyAdventureModCreator/)
 
 ***
 
@@ -48,7 +49,10 @@ pck_files=["data1/data1.pck", "maindata.pck"]
 * `enabled` this value is set by game and means that whether mod is enabled or not. If not, mod content won't be loaded
 * `main_script_file` contains information about path to main script file of the modification. That file tells game that modification adds new characters/stages etc.
 
-Don't worry I'm planning Godot Extension for creating that file inside editor etc.
+If you have plugin for creating files, just enable that and in the `MOD Info` (near to the file system tab) tab fill all fields.
+Godot will automatically copy file when exporting mod to the directory where the .pck file will be placed
+
+Also if you will leave the `PCK Files` field empty, godot will fill it while exporting the .pck file
 
 ***
 
@@ -89,4 +93,8 @@ Path has `res://Scenes/Stages/` prefix and argument in the `Globals.add_world()`
 
 **Note: If you will try to load save that was saved last time on stage from the modification and you have that modification uninstalled or disabled, game will crash**
 
+***
 
+### Example
+There is an example project, you can download it there:
+[download](https://dl.new-dev.tk/files/downloads/foxy-adventure/FoxyAdventureExampleMod.zip)
