@@ -44,7 +44,7 @@ So... Let's explain that.
 * `name` contains Modification's name
 * `pck_files` contains array of path('s) to .pck file(s) where any path is relative to the location of the .cfg file, but the .pck files MUST be inside same folder as the .cfg file is, but they can be placed in subfolders. If you wanna place them in subfolders write something like that:
 ```
-pck_files=["data1/data1.pck", "maindata.pck"])
+pck_files=["data1/data1.pck", "maindata.pck"]
 ```
 * `enabled` this value is set by game and means that whether mod is enabled or not. If not, mod content won't be loaded
 * `main_script_file` contains information about path to main script file of the modification. That file tells game that modification adds new characters/stages etc.
