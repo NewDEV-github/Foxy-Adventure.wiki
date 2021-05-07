@@ -1,6 +1,5 @@
 # Modifications
 
-***
 
 ### What's required to make modifications?
 You only need for now [Godot Engine](https://godotengine.org)
