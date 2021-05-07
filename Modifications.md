@@ -68,7 +68,7 @@ func add_stages():
 
 ### Main Script file syntax
 
-1. Adding an new character to character's list in the game:
+##### 1. Adding an new character to character's list in the game:
 
 `Globals.add_character("chname")` tells game to add file at: `res://Scenes/Characters/chname.tscn` to the characters list so the character will be able to be selected from menu while starting new game.
 
@@ -78,7 +78,9 @@ Path has `res://Scenes/Characters/` prefix and argument in the `Globals.add_char
 
 **Note: If you will try to load save that uses character from the modification and you have that modification uninstalled or disabled, game will crash**
 
-2. Adding an new world to their list in the game:
+    
+
+##### 2. Adding an new world to their list in the game:
 
 `Globals.add_world("lel")` tells game to add file at: `res://Scenes/Stages/lel.tscn` to the stages list so the stage will be able to be selected from menu while starting new game, but you will be able to skip that and continue playing a new game.
 
