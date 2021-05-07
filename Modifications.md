@@ -88,3 +88,5 @@ That means, in modification's file tree you will need to really place the file *
 Path has `res://Scenes/Stages/` prefix and argument in the `Globals.add_world()` must match base file name and it will be displayed as an stage's name in the list while selecting start-up world.
 
 **Note: If you will try to load save that was saved last time on stage from the modification and you have that modification uninstalled or disabled, game will crash**
+
+
