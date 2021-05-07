@@ -3,7 +3,7 @@
 
 ### What's required to make modifications?
 You only need for now [Godot Engine](https://godotengine.org).  
-There is also plugin that helps you with creating .cfg files for the game. More information is shown below
+There is also plugin that helps you with creating .cfg files for the game. More information is shown below.  
 [Download plugin here](https://github.com/NewDEV-github/FoxyAdventureModCreator/)
 
 ***
@@ -96,5 +96,5 @@ Path has `res://Scenes/Stages/` prefix and argument in the `Globals.add_world()`
 ***
 
 ### Example
-There is an example project, you can download it there:
+There is an example project, you can download it there.  
 [download](https://dl.new-dev.tk/files/downloads/foxy-adventure/FoxyAdventureExampleMod.zip)
