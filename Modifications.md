@@ -16,11 +16,10 @@ If you don't have any platform just simply create one :3
 ***
 
 ### How do they work?
-Simply. Modifications for Foxy Adventure contains 2 files in structure like that:
+Simply. Modifications for Foxy Adventure contains at least 2 files in structure like that:
 ```
-<Mod name>
- | <Mod name>.cfg
- | (some or only one .pck files)
+<Mod name>.cfg
+(some or only one .pck files)
 ```
 Where the .cfg file is an Configuration file that tells game some required information about the modification. There will be tool maybe that will generate that file while exporting the modification from Godot Engine
 
