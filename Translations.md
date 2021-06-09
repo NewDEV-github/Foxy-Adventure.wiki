@@ -1,3 +1,4 @@
+## Locales and languages
 | Locale  | Language and Variant              |
 |---------|-----------------------------------|
 | aa      | Afar                              |
@@ -363,3 +364,4 @@
 | zh_SG   | Chinese (Singapore)               |
 | zh_TW   | Chinese (Taiwan)                  |
 | zu_ZA   | Zulu (South Africa)               |
+##### Taken from [Godot Engine's documentation](https://docs.godotengine.org/en/stable/tutorials/i18n/locales.html#doc-locales)
