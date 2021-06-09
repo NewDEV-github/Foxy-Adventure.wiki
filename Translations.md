@@ -1,4 +1,5 @@
 | Języki | Języki i ich rodzaje |
+| ------ | -------------------- |
 | aa.    | Afar.                |
 | aa_DJ. | Afar (Dżibuti).      |
 aa_ER
