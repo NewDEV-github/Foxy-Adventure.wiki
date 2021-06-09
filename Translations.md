@@ -1,15 +1,6 @@
-# Language codes
-Języki
-Języki i ich rodzaje
-
-aa
-
-Afar
-
-aa_DJ
-
-afar (Dżibuti)
-
+| Języki | Języki i ich rodzaje |
+| aa.    | Afar.                |
+| aa_DJ. | Afar (Dżibuti).      |
 aa_ER
 
 afar (Erytrea)
