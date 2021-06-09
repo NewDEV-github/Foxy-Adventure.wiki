@@ -1,1447 +1,365 @@
-| Języki | Języki i ich rodzaje |
-| ------ | -------------------- |
-| aa.    | Afar.                |
-| aa_DJ. | Afar (Dżibuti).      |
-aa_ER
-
-afar (Erytrea)
-
-aa_ET
-
-afar (Etiopia)
-
-af
-
-afrykanerski
-
-af_ZA
-
-afrykanerski (Republika Południowej Afryki)
-
-agr_PE
-
-aguaruna (Peru)
-
-ak_GH
-
-akan (Ghana)
-
-am_ET
-
-amharski (Etiopia)
-
-an_ES
-
-aragoński (Hiszpania)
-
-anp_IN
-
-angika (Indie)
-
-ar
-
-arabski
-
-ar_AE
-
-arabski (Zjednoczone Emiraty Arabskie)
-
-ar_BH
-
-arabski (Bahrajn)
-
-ar_DZ
-
-arabski (Algeria)
-
-ar_EG
-
-arabski (Egipt)
-
-ar_IQ
-
-arabski (Irak)
-
-ar_JO
-
-arabski (Jordan)
-
-ar_KW
-
-arabski (Kuwejt)
-
-ar_LB
-
-arabski (Liban)
-
-ar_LY
-
-arabski (Libia)
-
-ar_MA
-
-arabski (Maroko)
-
-ar_OM
-
-arabski (Oman)
-
-ar_QA
-
-arabski (Katar)
-
-ar_SA
-
-arabski (Arabia Saudyjska)
-
-ar_SD
-
-arabski ()
-
-ar_SS
-
-Arabic (South Sudan)
-
-ar_SY
-
-arabski (Syria)
-
-ar_TN
-
-arabski (Tunezja)
-
-ar_YE
-
-arabski (Jemen)
-
-as_IN
-
-asamski (Indie)
-
-ast_ES
-
-asturian (Hiszpania)
-
-ayc_PE
-
-Połudiowe aymara (Peru)
-
-ay_PE
-
-aymara (Peru)
-
-az_AZ
-
-azerbejdżański (Azejberdżan)
-
-be
-
-białoruski
-
-be_BY
-
-białoruski (Białoruś)
-
-bem_ZM
-
-bemba (Zambia)
-
-ber_DZ
-
-Języki berberyjskie (Algeria)
-
-ber_MA
-
-Języki berberyjskie (Maroko)
-
-bg
-
-bułgarski
-
-bg_BG
-
-bułgarski (Bułgaria)
-
-bhb_IN
-
-bhili (Indie)
-
-bho_IN
-
-bhojpuri (Indie)
-
-bi_TV
-
-bislama (Tuvalu)
-
-bn
-
-bengalski
-
-bn_BD
-
-bengalski (Bangladesz)
-
-bn_IN
-
-bengalski (Indie)
-
-bo
-
-tybetański
-
-bo_CN
-
-tybetański (Chiny)
-
-bo_IN
-
-tybetański (Indie)
-
-br_FR
-
-bretoński (Francja)
-
-brx_IN
-
-bodo (Indie)
-
-bs_BA
-
-bośniacki (Bośnia i Hercegowina)
-
-byn_ER
-
-bilin (Erytrea)
-
-ca
-
-kataloński
-
-ca_AD
-
-kataloński (Andora)
-
-ca_ES
-
-kataloński (Hiszpania)
-
-ca_FR
-
-kataloński (Francja)
-
-ca_IT
-
-kataloński (Włochy)
-
-ce_RU
-
-czeczeński (Rosja)
-
-chr_US
-
-Cherokee (Stany Zjednoczone)
-
-cmn_TW
-
-chiński mandaryński (Taiwan)
-
-crh_UA
-
-krymskotatarski (Ukraina)
-
-csb_PL
-
-kaszubski (Polska)
-
-cs_CZ
-
-czeski
-
-cs_CZ
-
-czeski (Czechy)
-
-cv_RU
-
-czuwaski (Rosja)
-
-cy_GB
-
-walijski (Zjednoczone Krówestwo)
-
-da
-
-duński
-
-da_DK
-
-duński (Dania)
-
-de
-
-niemiecki
-
-de_AT
-
-niemiecki (Austria)
-
-de_BE
-
-niemiecki (Belgia)
-
-de_CH
-
-niemiecki (Szwajcaria)
-
-de_DE
-
-niemiecki (Niemcy)
-
-de_IT
-
-niemiecki (Włochy)
-
-de_LU
-
-niemiecki (Luksemburg)
-
-doi_IN
-
-dogri (Indie)
-
-dv_MV
-
-dhivehi (Malediwy)
-
-dz_BT
-
-dzongkha (Bhutan)
-
-el
-
-grecki
-
-el_CY
-
-grecki (Cypr)
-
-el_GR
-
-grecki (Grecja)
-
-en
-
-angielski
-
-en_AG
-
-angielski (Antigua i Barbuda)
-
-en_AU
-
-angielski (Australia)
-
-en_BW
-
-angielski (Botswana)
-
-en_CA
-
-angielski (Kanada)
-
-en_DK
-
-angielski (Dania)
-
-en_GB
-
-angielski (Zjednoczone Królestwo)
-
-en_HK
-
-angielski (Hong Kong)
-
-en_IE
-
-angielski (Irlandia)
-
-en_IL
-
-angielski (Izrael)
-
-en_IN
-
-angielski (Indie)
-
-en_NG
-
-angielski (Nigeria)
-
-en_NZ
-
-angielski (Nowa Zelandia)
-
-en_PH
-
-angielski (Filipiny)
-
-en_SG
-
-angielski (Singapur)
-
-en_US
-
-angielski (Stany Zjednoczone)
-
-en_ZA
-
-angielski (Republika Południowej Afryki)
-
-en_ZM
-
-angielski (Zambia)
-
-en_ZW
-
-angielski (Zimbabwe)
-
-eo
-
-esperanto
-
-es
-
-hiszpański
-
-es_AR
-
-hiszpański (Argentyna)
-
-es_BO
-
-hiszpański (Boliwia)
-
-es_CL
-
-hiszpański (Chile)
-
-es_CO
-
-hiszpański (Kolumbia)
-
-es_CR
-
-hiszpański (Kostaryka)
-
-en_CU
-
-hiszpański (Kuba)
-
-es_DO
-
-hiszpański (Dominikana)
-
-es_EC
-
-hiszpański (Ekwador)
-
-es_ES
-
-hiszpański (Hiszpania)
-
-es_GT
-
-hiszpański (Gwatemala)
-
-es_HN
-
-hiszpański (Honduras)
-
-es_MX
-
-hiszpański (Meksyk)
-
-es_NI
-
-hiszpański (Nikaragua)
-
-es_PA
-
-hiszpański (Panama)
-
-es_PE
-
-hiszpański (Peru)
-
-es_PR
-
-hiszpański (Portoryko)
-
-es_PY
-
-hiszpański (Paragwaj)
-
-es_SV
-
-hiszpański (Salvador)
-
-es_US
-
-hiszpański (Stany Zjednoczone)
-
-es_UY
-
-hiszpański (Urugwaj)
-
-es_VE
-
-hiszpański (Wenezuela)
-
-et
-
-estoński
-
-et_EE
-
-estoński (Estonia)
-
-eu
-
-baskijski
-
-eu_ES
-
-baskijski (Hiszpania)
-
-fa
-
-Perski
-
-fa_IR
-
-perski (Iran)
-
-ff_SN
-
-fulani (Senegal)
-
-fi
-
-fiński
-
-fi_FI
-
-fiński (Finlandia)
-
-fil
-
-Filipino
-
-fil_PH
-
-filipiński (Filipiny)
-
-fo_FO
-
-farerski (Wyspy Owcze)
-
-fr
-
-francuski
-
-fr_BE
-
-francuski (Belgia)
-
-fr_CA
-
-francuski (Kanada)
-
-fr_CH
-
-francuski (Szwajcaria)
-
-fr_FR
-
-francuski (Francja)
-
-fr_LU
-
-francuski (Luksemburg)
-
-fur_IT
-
-francuski (Włochy)
-
-fy_DE
-
-zachodnio fryzyjski (Niemcy)
-
-fy_NL
-
-zachodnio fryzyjski (Holandia)
-
-ga
-
-irlandzki
-
-ga_IE
-
-irlandzki (Irlandia)
-
-gd_GB
-
-szkocki gaelicki (Zjednoczone Królestwo)
-
-gez_ER
-
-geez (Erytrea)
-
-gez_ET
-
-geez (Etiopia)
-
-gl_ES
-
-galicyjski (Hiszpania)
-
-gu_IN
-
-gudżarati (Indie)
-
-gv_GB
-
-manx (Zjednoczone Królestwo)
-
-hak_TW
-
-chiński hakka (Taiwan)
-
-ha_NG
-
-hausa (Nigeria)
-
-he
-
-hebrajski
-
-he_IL
-
-hebrajski (Izrael)
-
-hi
-
-hinduski
-
-hi_IN
-
-hinduski (Indie)
-
-hne_IN
-
-chhattisgarhi (Indie)
-
-hr
-
-chorwacki
-
-hr_HR
-
-chorwacki (Chorwacja)
-
-hsb_DE
-
-górnołużycki (Niemcy)
-
-ht_HT
-
-haitański (Haiti)
-
-hu
-
-węgierski
-
-hu_HU
-
-węgierski (Węgry)
-
-hus_MX
-
-huastec (Meksyk)
-
-hy_AM
-
-armeński (Armenia)
-
-ia_FR
-
-interlingua (Francja)
-
-id
-
-indonezyjski
-
-id_ID
-
-indonezyjski
-
-ig_NG
-
-igbo (Nigeria)
-
-ik_CA
-
-inupiaq (Kanada)
-
-is
-
-islandzki
-
-is_IS
-
-islandzki (Islandia)
-
-it
-
-włoski
-
-it_CH
-
-włoski (Szwajcaria)
-
-it_IT
-
-włoski (Włochy)
-
-iu_CA
-
-inuktitut (Kanada)
-
-ja
-
-japoński
-
-ja_JP
-
-japoński (Japonia)
-
-kab_DZ
-
-kabyle (Algeria)
-
-ka
-
-Georgian
-
-ka_GE
-
-gruziński (Gruzja)
-
-kk_KZ
-
-kazachski (Kazachstan)
-
-kl_GL
-
-kalaallisut (Grenlandia)
-
-km_KH
-
-środkowo khmerski (Kambodża)
-
-kn_IN
-
-kannada (Indie)
-
-kok_IN
-
-konkani (Indie)
-
-ko
-
-koreański
-
-ko_KR
-
-koreański (Południowa Korea)
-
-ks_IN
-
-kasmiri (Indie)
-
-ku
-
-kurdyjski
-
-ku_TR
-
-kurdyjski (Turcja)
-
-kw_GB
-
-korwalijski (Zjednoczone Królestwo)
-
-ky_KG
-
-kirgizski (Kirgistan)
-
-lb_LU
-
-luksemburski (Luksemburg)
-
-lg_UG
-
-ganda (Uganda)
-
-li_BE
-
-Limburgan (Belgia)
-
-li_NL
-
-limburian (Holenderski)
-
-lij_IT
-
-liguryjski (Włochy)
-
-ln_CD
-
-lingala (Kongo)
-
-lo_LA
-
-lao (Laos)
-
-lt
-
-litewski
-
-lt_LT
-
-litewski (Litwa)
-
-lv
-
-łotewski
-
-lv_LV
-
-łotewski (Łotwa)
-
-lzh_TW
-
-literacki chiński (Tajwan)
-
-mag_IN
-
-magahi (Indie)
-
-mai_IN
-
-maithili (Indie)
-
-mg_MG
-
-malgaski (Madagaskar)
-
-mh_MH
-
-marshallese (Wyspy Marshalla)
-
-mhr_RU
-
-wschodnia mari (Rosja)
-
-mi
-
-Maori
-
-mi_NZ
-
-mao (Nowa Zelandia)
-
-miq_NI
-
-Mískito (Nicaragua)
-
-mk
-
-macedoński
-
-mk_MK
-
-macedoński (Macedonia)
-
-ml
-
-Malayalam
-
-ml_IN
-
-malajalam (Indie)
-
-mni_IN
-
-manipuri (Indie)
-
-mn_MN
-
-mongolski (Mongolia)
-
-mr_IN
-
-marathi (Indie)
-
-ms
-
-malajski
-
-ms_MY
-
-malajski (Malezja)
-
-mt
-
-maltański
-
-mt_MT
-
-maltański (Malta)
-
-my_MM
-
-birmański (Birma)
-
-myv_RU
-
-Erzya (Russia)
-
-nah_MX
-
-języki nahuatl (Meksyk)
-
-nan_TW
-
-min nan chiński (Taiwan)
-
-nb
-
-norweski Bokmål
-
-nb_NO
-
-norweski Bokmål (Norwegia)
-
-nds_DE
-
-dolnosaksoński (Niemcy)
-
-nds_NL
-
-dolnosaksoński (Holandia)
-
-ne_NP
-
-nepalski (Nepal)
-
-nhn_MX
-
-środkowy nahuatl (Meksyk)
-
-niu_NU
-
-niuean (Niue)
-
-niu_NZ
-
-niuean (Nowa Zelandia)
-
-nl
-
-duński
-
-nl_AW
-
-duński (Aruba)
-
-nl_BE
-
-duński (Belgia)
-
-nl_NL
-
-duński (Holandia)
-
-nn
-
-norweski nynorsk
-
-nn_NO
-
-norweski nynorsk (Norwegia)
-
-nr_ZA
-
-południowe nbedele (Republika Południowej Afryki)
-
-nso_ZA
-
-pedi (Republika Południowej Afryki)
-
-oc_FR
-
-prowansalski (Francja)
-
-om
-
-oromski
-
-om_ET
-
-oromski
-
-om_KE
-
-oromski (Kenia)
-
-or_IN
-
-oriya (Indie)
-
-os_RU
-
-osetyjski (Rosja)
-
-pa_IN
-
-panjabi (Indie)
-
-pap
-
-papiamento
-
-pap_AN
-
-papiamento (Holenderskie Antyle)
-
-pap_AW
-
-papiamento (Aruba)
-
-pap_CW
-
-papiamento (Curaçao)
-
-pa_PK
-
-panjabi (Pakistan)
-
-pl
-
-polski
-
-pl_PL
-
-polski (Polska)
-
-pr
-
-piracki
-
-ps_AF
-
-pushto (Afganistan)
-
-pt
-
-portugalski
-
-pt_BR
-
-portugalski (Brazylia)
-
-pt_PT
-
-portugalski (Portugalia)
-
-quy_PE
-
-ayacucho quechua (Peru)
-
-quz_PE
-
-cusco quechua (Peru)
-
-raj_IN
-
-Radżasthani (Indie)
-
-ro
-
-rumuński
-
-ro_RO
-
-rumuński (Rumunia)
-
-ru
-
-rosyjski
-
-ru_RU
-
-rosyjski (Rosja)
-
-ru_UA
-
-rosyjski (Ukraina)
-
-rw_RW
-
-kinyarwanda (Rwanda)
-
-sa_IN
-
-sanskrycki (Indie)
-
-sat_IN
-
-santali (Indie)
-
-sc_IT
-
-sardyński (Włochy)
-
-sco
-
-szkocki
-
-sd_IN
-
-sindhi (Indie)
-
-se_NO
-
-północne sami (Norwegia)
-
-sgs_LT
-
-żmudzki
-
-shs_CA
-
-shuswap (Kanada)
-
-sid_ET
-
-Sidamo (Etiopia)
-
-si
-
-Sinhala
-
-si_LK
-
-Sinhala (Sri Lanka)
-
-sk
-
-słowacki
-
-sk_SK
-
-słowacki (Słowacja)
-
-sl
-
-słoweński
-
-sl_SI
-
-Slovenian (Slovenia)
-
-so
-
-somalijski
-
-so_DJ
-
-somalijski (Dżibuti)
-
-so_ET
-
-somalijski (Etiopia)
-
-so_KE
-
-somalijski (Kenia)
-
-so_SO
-
-somalijski (Somalia)
-
-son_ML
-
-języki songhai (Mali)
-
-sq
-
-albański
-
-sq_AL
-
-albański (Albania)
-
-sq_KV
-
-albański (Kosovo)
-
-sq_MK
-
-albański (Macedonia)
-
-sr
-
-serbski
-
-sr_Cyrl
-
-Serbian (Cyrillic)
-
-sr_Latn
-
-Serbian (Latin)
-
-sr_ME
-
-serbski (Czarnogóra)
-
-sr_RS
-
-serbski (Serbia)
-
-ss_ZA
-
-swati (Republika Południowej Afryki)
-
-st_ZA
-
-południowe sotho (Republika Południowej Afryki)
-
-sv
-
-szwedzki
-
-sv_FI
-
-szwedzki (Finlandia)
-
-sv_SE
-
-szwedzki (Szwecja)
-
-sw_KE
-
-suahili (Kenia)
-
-sw_TZ
-
-suahili (Tanzania)
-
-szl_PL
-
-Śląski (Polska)
-
-ta
-
-tamil
-
-ta_IN
-
-tamil (Indie)
-
-ta_LK
-
-tamil (sri lanka)
-
-tcy_IN
-
-tulu (Indie)
-
-te
-
-Telugu
-
-te_IN
-
-telugu (Indie)
-
-tg_TJ
-
-tadżycki (Tadżykistan)
-
-the_NP
-
-chitwania tharu (Nepal)
-
-th
-
-tajski
-
-th_TH
-
-tajski (Tajlandia)
-
-ti
-
-tigrinya
-
-ti_ER
-
-tigrinya Erytrea
-
-ti_ET
-
-tigrinya Etiopia
-
-tig_ER
-
-tigre (Erytrea)
-
-tk_TM
-
-turkmeński (Turkmenistan)
-
-tl_PH
-
-tagalog Filipiny
-
-tn_ZA
-
-tswana (Republika Południowej Afryki)
-
-tr
-
-turecki
-
-tr_CY
-
-Turecki (Cypr)
-
-tr_TR
-
-turecki (Turcja)
-
-ts_ZA
-
-tsonga (Republika Południowej Afryki)
-
-tt_RU
-
-tatarski (Rosja)
-
-ug_CN
-
-ujgur (Chiny)
-
-uk
-
-ukraiński
-
-uk_UA
-
-ukraiński (Ukraina)
-
-unm_US
-
-unami (Stany Zjednoczone)
-
-ur
-
-urgu
-
-ur_IN
-
-urdu (Indie)
-
-ur_PK
-
-urdu (Pakistan)
-
-uz
-
-uzbecki
-
-uz_UZ
-
-uzbecki (Uzbekistan)
-
-ve_ZA
-
-venda (Republika Południowej Afryki)
-
-vi
-
-wietnamski
-
-vi_VN
-
-wietnamski (Wietnam)
-
-wa_BE
-
-waloński (Belgia)
-
-wae_CH
-
-walser (Szwajceria)
-
-wal_ET
-
-wolaytta (Etiopia)
-
-wo_SN
-
-wolof (Senegal)
-
-xh_ZA
-
-xhosa (Republika Południowej Afryki)
-
-yi_US
-
-jidysz (Stany Zjednoczone)
-
-yo_NG
-
-yoruba (Nigeria)
-
-yue_HK
-
-chiński yue
-
-zh
-
-chiński
-
-zh_CN
-
-chiński (Chiny)
-
-zh_HK
-
-chiński (Hong Kong)
-
-zh_SG
-
-chiński (Singapur)
-
-zh_TW
-
-chiński (Taiwan)
-
-zu_ZA
-
-zulu (Republika Południowej Afryki)
+| Locale  | Language and Variant              |
+|---------|-----------------------------------|
+| aa      | Afar                              |
+| aa_DJ   | Afar (Djibouti)                   |
+| aa_ER   | Afar (Eritrea)                    |
+| aa_ET   | Afar (Ethiopia)                   |
+| af      | Afrikaans                         |
+| af_ZA   | Afrikaans (South Africa)          |
+| agr_PE  | Aguaruna (Peru)                   |
+| ak_GH   | Akan (Ghana)                      |
+| am_ET   | Amharic (Ethiopia)                |
+| an_ES   | Aragonese (Spain)                 |
+| anp_IN  | Angika (India)                    |
+| ar      | Arabic                            |
+| ar_AE   | Arabic (United Arab Emirates)     |
+| ar_BH   | Arabic (Bahrain)                  |
+| ar_DZ   | Arabic (Algeria)                  |
+| ar_EG   | Arabic (Egypt)                    |
+| ar_IQ   | Arabic (Iraq)                     |
+| ar_JO   | Arabic (Jordan)                   |
+| ar_KW   | Arabic (Kuwait)                   |
+| ar_LB   | Arabic (Lebanon)                  |
+| ar_LY   | Arabic (Libya)                    |
+| ar_MA   | Arabic (Morocco)                  |
+| ar_OM   | Arabic (Oman)                     |
+| ar_QA   | Arabic (Qatar)                    |
+| ar_SA   | Arabic (Saudi Arabia)             |
+| ar_SD   | Arabic (Sudan)                    |
+| ar_SS   | Arabic (South Sudan)              |
+| ar_SY   | Arabic (Syria)                    |
+| ar_TN   | Arabic (Tunisia)                  |
+| ar_YE   | Arabic (Yemen)                    |
+| as_IN   | Assamese (India)                  |
+| ast_ES  | Asturian (Spain)                  |
+| ayc_PE  | Southern Aymara (Peru)            |
+| ay_PE   | Aymara (Peru)                     |
+| az_AZ   | Azerbaijani (Azerbaijan)          |
+| be      | Belarusian                        |
+| be_BY   | Belarusian (Belarus)              |
+| bem_ZM  | Bemba (Zambia)                    |
+| ber_DZ  | Berber languages (Algeria)        |
+| ber_MA  | Berber languages (Morocco)        |
+| bg      | Bulgarian                         |
+| bg_BG   | Bulgarian (Bulgaria)              |
+| bhb_IN  | Bhili (India)                     |
+| bho_IN  | Bhojpuri (India)                  |
+| bi_TV   | Bislama (Tuvalu)                  |
+| bn      | Bengali                           |
+| bn_BD   | Bengali (Bangladesh)              |
+| bn_IN   | Bengali (India)                   |
+| bo      | Tibetan                           |
+| bo_CN   | Tibetan (China)                   |
+| bo_IN   | Tibetan (India)                   |
+| br_FR   | Breton (France)                   |
+| brx_IN  | Bodo (India)                      |
+| bs_BA   | Bosnian (Bosnia and Herzegovina)  |
+| byn_ER  | Bilin (Eritrea)                   |
+| ca      | Catalan                           |
+| ca_AD   | Catalan (Andorra)                 |
+| ca_ES   | Catalan (Spain)                   |
+| ca_FR   | Catalan (France)                  |
+| ca_IT   | Catalan (Italy)                   |
+| ce_RU   | Chechen (Russia)                  |
+| chr_US  | Cherokee (United States)          |
+| cmn_TW  | Mandarin Chinese (Taiwan)         |
+| crh_UA  | Crimean Tatar (Ukraine)           |
+| csb_PL  | Kashubian (Poland)                |
+| cs      | Czech                             |
+| cs_CZ   | Czech (Czech Republic)            |
+| cv_RU   | Chuvash (Russia)                  |
+| cy_GB   | Welsh (United Kingdom)            |
+| da      | Danish                            |
+| da_DK   | Danish (Denmark)                  |
+| de      | German                            |
+| de_AT   | German (Austria)                  |
+| de_BE   | German (Belgium)                  |
+| de_CH   | German (Switzerland)              |
+| de_DE   | German (Germany)                  |
+| de_IT   | German (Italy)                    |
+| de_LU   | German (Luxembourg)               |
+| doi_IN  | Dogri (India)                     |
+| dv_MV   | Dhivehi (Maldives)                |
+| dz_BT   | Dzongkha (Bhutan)                 |
+| el      | Greek                             |
+| el_CY   | Greek (Cyprus)                    |
+| el_GR   | Greek (Greece)                    |
+| en      | English                           |
+| en_AG   | English (Antigua and Barbuda)     |
+| en_AU   | English (Australia)               |
+| en_BW   | English (Botswana)                |
+| en_CA   | English (Canada)                  |
+| en_DK   | English (Denmark)                 |
+| en_GB   | English (United Kingdom)          |
+| en_HK   | English (Hong Kong)               |
+| en_IE   | English (Ireland)                 |
+| en_IL   | English (Israel)                  |
+| en_IN   | English (India)                   |
+| en_NG   | English (Nigeria)                 |
+| en_NZ   | English (New Zealand)             |
+| en_PH   | English (Philippines)             |
+| en_SG   | English (Singapore)               |
+| en_US   | English (United States)           |
+| en_ZA   | English (South Africa)            |
+| en_ZM   | English (Zambia)                  |
+| en_ZW   | English (Zimbabwe)                |
+| eo      | Esperanto                         |
+| es      | Spanish                           |
+| es_AR   | Spanish (Argentina)               |
+| es_BO   | Spanish (Bolivia)                 |
+| es_CL   | Spanish (Chile)                   |
+| es_CO   | Spanish (Colombia)                |
+| es_CR   | Spanish (Costa Rica)              |
+| en_CU   | Spanish (Cuba)                    |
+| es_DO   | Spanish (Dominican Republic)      |
+| es_EC   | Spanish (Ecuador)                 |
+| es_ES   | Spanish (Spain)                   |
+| es_GT   | Spanish (Guatemala)               |
+| es_HN   | Spanish (Honduras)                |
+| es_MX   | Spanish (Mexico)                  |
+| es_NI   | Spanish (Nicaragua)               |
+| es_PA   | Spanish (Panama)                  |
+| es_PE   | Spanish (Peru)                    |
+| es_PR   | Spanish (Puerto Rico)             |
+| es_PY   | Spanish (Paraguay)                |
+| es_SV   | Spanish (El Salvador)             |
+| es_US   | Spanish (United States)           |
+| es_UY   | Spanish (Uruguay)                 |
+| es_VE   | Spanish (Venezuela)               |
+| et      | Estonian                          |
+| et_EE   | Estonian (Estonia)                |
+| eu      | Basque                            |
+| eu_ES   | Basque (Spain)                    |
+| fa      | Persian                           |
+| fa_IR   | Persian (Iran)                    |
+| ff_SN   | Fulah (Senegal)                   |
+| fi      | Finnish                           |
+| fi_FI   | Finnish (Finland)                 |
+| fil     | Filipino                          |
+| fil_PH  | Filipino (Philippines)            |
+| fo_FO   | Faroese (Faroe Islands)           |
+| fr      | French                            |
+| fr_BE   | French (Belgium)                  |
+| fr_CA   | French (Canada)                   |
+| fr_CH   | French (Switzerland)              |
+| fr_FR   | French (France)                   |
+| fr_LU   | French (Luxembourg)               |
+| fur_IT  | Friulian (Italy)                  |
+| fy_DE   | Western Frisian (Germany)         |
+| fy_NL   | Western Frisian (Netherlands)     |
+| ga      | Irish                             |
+| ga_IE   | Irish (Ireland)                   |
+| gd_GB   | Scottish Gaelic (United Kingdom)  |
+| gez_ER  | Geez (Eritrea)                    |
+| gez_ET  | Geez (Ethiopia)                   |
+| gl_ES   | Galician (Spain)                  |
+| gu_IN   | Gujarati (India)                  |
+| gv_GB   | Manx (United Kingdom)             |
+| hak_TW  | Hakka Chinese (Taiwan)            |
+| ha_NG   | Hausa (Nigeria)                   |
+| he      | Hebrew                            |
+| he_IL   | Hebrew (Israel)                   |
+| hi      | Hindi                             |
+| hi_IN   | Hindi (India)                     |
+| hne_IN  | Chhattisgarhi (India)             |
+| hr      | Croatian                          |
+| hr_HR   | Croatian (Croatia)                |
+| hsb_DE  | Upper Sorbian (Germany)           |
+| ht_HT   | Haitian (Haiti)                   |
+| hu      | Hungarian                         |
+| hu_HU   | Hungarian (Hungary)               |
+| hus_MX  | Huastec (Mexico)                  |
+| hy_AM   | Armenian (Armenia)                |
+| ia_FR   | Interlingua (France)              |
+| id      | Indonesian                        |
+| id_ID   | Indonesian (Indonesia)            |
+| ig_NG   | Igbo (Nigeria)                    |
+| ik_CA   | Inupiaq (Canada)                  |
+| is      | Icelandic                         |
+| is_IS   | Icelandic (Iceland)               |
+| it      | Italian                           |
+| it_CH   | Italian (Switzerland)             |
+| it_IT   | Italian (Italy)                   |
+| iu_CA   | Inuktitut (Canada)                |
+| ja      | Japanese                          |
+| ja_JP   | Japanese (Japan)                  |
+| kab_DZ  | Kabyle (Algeria)                  |
+| ka      | Georgian                          |
+| ka_GE   | Georgian (Georgia)                |
+| kk_KZ   | Kazakh (Kazakhstan)               |
+| kl_GL   | Kalaallisut (Greenland)           |
+| km_KH   | Central Khmer (Cambodia)          |
+| kn_IN   | Kannada (India)                   |
+| kok_IN  | Konkani (India)                   |
+| ko      | Korean                            |
+| ko_KR   | Korean (South Korea)              |
+| ks_IN   | Kashmiri (India)                  |
+| ku      | Kurdish                           |
+| ku_TR   | Kurdish (Turkey)                  |
+| kw_GB   | Cornish (United Kingdom)          |
+| ky_KG   | Kirghiz (Kyrgyzstan)              |
+| lb_LU   | Luxembourgish (Luxembourg)        |
+| lg_UG   | Ganda (Uganda)                    |
+| li_BE   | Limburgan (Belgium)               |
+| li_NL   | Limburgan (Netherlands)           |
+| lij_IT  | Ligurian (Italy)                  |
+| ln_CD   | Lingala (Congo)                   |
+| lo_LA   | Lao (Laos)                        |
+| lt      | Lithuanian                        |
+| lt_LT   | Lithuanian (Lithuania)            |
+| lv      | Latvian                           |
+| lv_LV   | Latvian (Latvia)                  |
+| lzh_TW  | Literary Chinese (Taiwan)         |
+| mag_IN  | Magahi (India)                    |
+| mai_IN  | Maithili (India)                  |
+| mg_MG   | Malagasy (Madagascar)             |
+| mh_MH   | Marshallese (Marshall Islands)    |
+| mhr_RU  | Eastern Mari (Russia)             |
+| mi      | Maori                             |
+| mi_NZ   | Maori (New Zealand)               |
+| miq_NI  | Mískito (Nicaragua)               |
+| mk      | Macedonian                        |
+| mk_MK   | Macedonian (Macedonia)            |
+| ml      | Malayalam                         |
+| ml_IN   | Malayalam (India)                 |
+| mni_IN  | Manipuri (India)                  |
+| mn_MN   | Mongolian (Mongolia)              |
+| mr_IN   | Marathi (India)                   |
+| ms      | Malay                             |
+| ms_MY   | Malay (Malaysia)                  |
+| mt      | Maltese                           |
+| mt_MT   | Maltese (Malta)                   |
+| my_MM   | Burmese (Myanmar)                 |
+| myv_RU  | Erzya (Russia)                    |
+| nah_MX  | Nahuatl languages (Mexico)        |
+| nan_TW  | Min Nan Chinese (Taiwan)          |
+| nb      | Norwegian Bokmål                  |
+| nb_NO   | Norwegian Bokmål (Norway)         |
+| nds_DE  | Low German (Germany)              |
+| nds_NL  | Low German (Netherlands)          |
+| ne_NP   | Nepali (Nepal)                    |
+| nhn_MX  | Central Nahuatl (Mexico)          |
+| niu_NU  | Niuean (Niue)                     |
+| niu_NZ  | Niuean (New Zealand)              |
+| nl      | Dutch                             |
+| nl_AW   | Dutch (Aruba)                     |
+| nl_BE   | Dutch (Belgium)                   |
+| nl_NL   | Dutch (Netherlands)               |
+| nn      | Norwegian Nynorsk                 |
+| nn_NO   | Norwegian Nynorsk (Norway)        |
+| nr_ZA   | South Ndebele (South Africa)      |
+| nso_ZA  | Pedi (South Africa)               |
+| oc_FR   | Occitan (France)                  |
+| om      | Oromo                             |
+| om_ET   | Oromo (Ethiopia)                  |
+| om_KE   | Oromo (Kenya)                     |
+| or_IN   | Oriya (India)                     |
+| os_RU   | Ossetian (Russia)                 |
+| pa_IN   | Panjabi (India)                   |
+| pap     | Papiamento                        |
+| pap_AN  | Papiamento (Netherlands Antilles) |
+| pap_AW  | Papiamento (Aruba)                |
+| pap_CW  | Papiamento (Curaçao)              |
+| pa_PK   | Panjabi (Pakistan)                |
+| pl      | Polish                            |
+| pl_PL   | Polish (Poland)                   |
+| pr      | Pirate                            |
+| ps_AF   | Pushto (Afghanistan)              |
+| pt      | Portuguese                        |
+| pt_BR   | Portuguese (Brazil)               |
+| pt_PT   | Portuguese (Portugal)             |
+| quy_PE  | Ayacucho Quechua (Peru)           |
+| quz_PE  | Cusco Quechua (Peru)              |
+| raj_IN  | Rajasthani (India)                |
+| ro      | Romanian                          |
+| ro_RO   | Romanian (Romania)                |
+| ru      | Russian                           |
+| ru_RU   | Russian (Russia)                  |
+| ru_UA   | Russian (Ukraine)                 |
+| rw_RW   | Kinyarwanda (Rwanda)              |
+| sa_IN   | Sanskrit (India)                  |
+| sat_IN  | Santali (India)                   |
+| sc_IT   | Sardinian (Italy)                 |
+| sco     | Scots                             |
+| sd_IN   | Sindhi (India)                    |
+| se_NO   | Northern Sami (Norway)            |
+| sgs_LT  | Samogitian (Lithuania)            |
+| shs_CA  | Shuswap (Canada)                  |
+| sid_ET  | Sidamo (Ethiopia)                 |
+| si      | Sinhala                           |
+| si_LK   | Sinhala (Sri Lanka)               |
+| sk      | Slovak                            |
+| sk_SK   | Slovak (Slovakia)                 |
+| sl      | Slovenian                         |
+| sl_SI   | Slovenian (Slovenia)              |
+| so      | Somali                            |
+| so_DJ   | Somali (Djibouti)                 |
+| so_ET   | Somali (Ethiopia)                 |
+| so_KE   | Somali (Kenya)                    |
+| so_SO   | Somali (Somalia)                  |
+| son_ML  | Songhai languages (Mali)          |
+| sq      | Albanian                          |
+| sq_AL   | Albanian (Albania)                |
+| sq_KV   | Albanian (Kosovo)                 |
+| sq_MK   | Albanian (Macedonia)              |
+| sr      | Serbian                           |
+| sr_Cyrl | Serbian (Cyrillic)                |
+| sr_Latn | Serbian (Latin)                   |
+| sr_ME   | Serbian (Montenegro)              |
+| sr_RS   | Serbian (Serbia)                  |
+| ss_ZA   | Swati (South Africa)              |
+| st_ZA   | Southern Sotho (South Africa)     |
+| sv      | Swedish                           |
+| sv_FI   | Swedish (Finland)                 |
+| sv_SE   | Swedish (Sweden)                  |
+| sw_KE   | Swahili (Kenya)                   |
+| sw_TZ   | Swahili (Tanzania)                |
+| szl_PL  | Silesian (Poland)                 |
+| ta      | Tamil                             |
+| ta_IN   | Tamil (India)                     |
+| ta_LK   | Tamil (Sri Lanka)                 |
+| tcy_IN  | Tulu (India)                      |
+| te      | Telugu                            |
+| te_IN   | Telugu (India)                    |
+| tg_TJ   | Tajik (Tajikistan)                |
+| the_NP  | Chitwania Tharu (Nepal)           |
+| th      | Thai                              |
+| th_TH   | Thai (Thailand)                   |
+| ti      | Tigrinya                          |
+| ti_ER   | Tigrinya (Eritrea)                |
+| ti_ET   | Tigrinya (Ethiopia)               |
+| tig_ER  | Tigre (Eritrea)                   |
+| tk_TM   | Turkmen (Turkmenistan)            |
+| tl_PH   | Tagalog (Philippines)             |
+| tn_ZA   | Tswana (South Africa)             |
+| tr      | Turkish                           |
+| tr_CY   | Turkish (Cyprus)                  |
+| tr_TR   | Turkish (Turkey)                  |
+| ts_ZA   | Tsonga (South Africa)             |
+| tt_RU   | Tatar (Russia)                    |
+| ug_CN   | Uighur (China)                    |
+| uk      | Ukrainian                         |
+| uk_UA   | Ukrainian (Ukraine)               |
+| unm_US  | Unami (United States)             |
+| ur      | Urdu                              |
+| ur_IN   | Urdu (India)                      |
+| ur_PK   | Urdu (Pakistan)                   |
+| uz      | Uzbek                             |
+| uz_UZ   | Uzbek (Uzbekistan)                |
+| ve_ZA   | Venda (South Africa)              |
+| vi      | Vietnamese                        |
+| vi_VN   | Vietnamese (Vietnam)              |
+| wa_BE   | Walloon (Belgium)                 |
+| wae_CH  | Walser (Switzerland)              |
+| wal_ET  | Wolaytta (Ethiopia)               |
+| wo_SN   | Wolof (Senegal)                   |
+| xh_ZA   | Xhosa (South Africa)              |
+| yi_US   | Yiddish (United States)           |
+| yo_NG   | Yoruba (Nigeria)                  |
+| yue_HK  | Yue Chinese (Hong Kong)           |
+| zh      | Chinese                           |
+| zh_CN   | Chinese (China)                   |
+| zh_HK   | Chinese (Hong Kong)               |
+| zh_SG   | Chinese (Singapore)               |
+| zh_TW   | Chinese (Taiwan)                  |
+| zu_ZA   | Zulu (South Africa)               |
