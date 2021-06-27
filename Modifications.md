@@ -2,7 +2,7 @@
 
 
 ### What's required to make modifications?
-You only need for now [Godot Engine](https://godotengine.org).  
+You only need for now [Godot Engine](https://godotengine.org) and SDK (will be downloadable later).  
 There is also plugin that helps you with creating .cfg files for the game. More information is shown below.  
 [Download plugin here](https://github.com/NewDEV-github/FoxyAdventureModCreator/)
 
@@ -73,11 +73,11 @@ func add_stages():
 
 ##### 1. Adding an new character to character's list in the game:
 
-`Globals.add_character("chname")` tells game to add file at: `res://Scenes/Characters/chname.tscn` to the characters list so the character will be able to be selected from menu while starting new game.
+`FoxyAdventureSDK.Characters.register_character("chname")` tells game to add file at: `res://Scenes/Characters/chname.tscn` to the characters list so the character will be able to be selected from menu while starting new game.
 
 That means, in modification's file tree you will need to really place the file **in the** `res://Scenes/Characters/` directory.
 
-Path has `res://Scenes/Characters/` prefix and argument in the `Globals.add_character()` must match base file name and it will be displayed as an character's name in the list while creating new save.
+Path has `res://Scenes/Characters/` prefix and argument in the `FoxyAdventureSDK.Characters.register_character()` must match base file name and it will be displayed as an character's name in the list while creating new save.
 
 **Note: If you will try to load save that uses character from the modification and you have that modification uninstalled or disabled, game will crash**
 
@@ -85,16 +85,15 @@ Path has `res://Scenes/Characters/` prefix and argument in the `Globals.add_char
 
 ##### 2. Adding an new world to their list in the game:
 
-`Globals.add_world("lel")` tells game to add file at: `res://Scenes/Stages/lel.tscn` to the stages list so the stage will be able to be selected from menu while starting new game, but you will be able to skip that and continue playing a new game.
+`FoxyAdventureSDK.Worlds.register_world("lel")` tells game to add file at: `res://Scenes/Stages/lel.tscn` to the stages list so the stage will be able to be selected from menu while starting new game, but you will be able to skip that and continue playing a new game.
 
 That means, in modification's file tree you will need to really place the file **in the** `res://Scenes/Stages/` directory.
 
-Path has `res://Scenes/Stages/` prefix and argument in the `Globals.add_world()` must match base file name and it will be displayed as an stage's name in the list while selecting start-up world.
+Path has `res://Scenes/Stages/` prefix and argument in the `FoxyAdventureSDK.Worlds.register_world()` must match base file name and it will be displayed as an stage's name in the list while selecting start-up world.
 
 **Note: If you will try to load save that was saved last time on stage from the modification and you have that modification uninstalled or disabled, game will crash**
 
 ***
 
-### Example
-There is an example project, you can download it there.  
-[download](https://dl.new-dev.tk/files/downloads/foxy-adventure/FoxyAdventureExampleMod.zip)
+### Examples
+Soon....
