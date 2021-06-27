@@ -62,9 +62,9 @@ It has its own syntax with 2 MUST-HAVE functions. If you won't include them, mod
 ```gdscript
 extends Node
 func add_characters():
-    Globals.add_character("chname")
+    FoxyAdventureSDK.Characters.register_character("chname")
 func add_stages():
-    Globals.add_custom_world("lel")
+    FoxyAdventureSDK.Worlds.register_world("lel")
 ```
 
 ***
