@@ -118,12 +118,12 @@ func _ready():
 ```
 # Functions
 `get_lifes()`   
-`add_lifes(anmount:int)` 
-`set_lifes(anmount:int)`
+`add_lifes(anmount:int)`   
+`set_lifes(anmount:int)`   
 `remove_lifes(anmount:int)`  
 `get_coins()`   
-`add_coins(anmount:int)` 
-`set_coins(anmount:int)`
-`remove_coins(anmount:int)`  
+`add_coins(anmount:int)`   
+`set_coins(anmount:int)`   
+`remove_coins(anmount:int)`   
 `register_character(name:String, path:String)`   
 `register_world(name:String, path:String)`   
