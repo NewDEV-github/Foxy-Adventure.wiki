@@ -1,5 +1,7 @@
 # About the SDK
-some text
+## Downloading and installation
+Download newest version of SDK [there](https://github.com/NewDEV-github/Foxy-Adventure/archive/refs/heads/sdk.zip) and put it into the game.   
+It's as simple as It says
 # Examples
 ## Lifes
 ### 1. Getting lifes
