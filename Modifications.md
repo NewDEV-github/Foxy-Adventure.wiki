@@ -57,7 +57,12 @@ Also if you will leave the `PCK Files` field empty, godot will fill it while exp
 ***
 
 ### Main Script file - what's that?!
-This is script that's being executed by game after loading all .pick files of the modification.
+This is script that's being executed by game after loading all .pck files of the modification.
 It has its own syntax with 2 MUST-HAVE functions. If you won't include them, mod will crash and game will do also. If you have those functions you can code that script as you want to
-
+```gdscript
+add_stages()
+```
+```gdscript
+add_characters()
+```
 For functions documentations and examples of their usage (e.g. how to add character or world, refer to [SDK](https://github.com/NewDEV-github/Foxy-Adventure/wiki/SDK)) documentation, please
