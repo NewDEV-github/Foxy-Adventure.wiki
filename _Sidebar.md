@@ -1,1 +1,0 @@
-![logo.png](https://dl.new-dev.tk/img/core-img/icon.png)
