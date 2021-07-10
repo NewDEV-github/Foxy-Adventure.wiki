@@ -117,13 +117,62 @@ func _ready():
 	sdk.register_character("name", "res://path/to/your/character") #character with name 'name' will be registered and game will load it from given path
 ```
 # Functions
-`get_lifes()`   
-`add_lifes(anmount:int)`   
-`set_lifes(anmount:int)`   
-`remove_lifes(anmount:int)`  
-`get_coins()`   
-`add_coins(anmount:int)`   
-`set_coins(anmount:int)`   
-`remove_coins(anmount:int)`   
-`register_character(name:String, path:String)`   
-`register_world(name:String, path:String)`   
+### add_coins   
+Adds given as an argument anmount of coins
+```gdscript
+add_coins(anmount:int)
+```
+
+### add_lifes   
+Adds given as an argument anmount of lifes
+```gdscript
+add_lifes(anmount:int)
+```
+
+### get_coins   
+Returns current anmount of coins in the game
+```gdscript
+get_coins()
+```
+
+### get_lifes   
+Returns current anmount of lifes in the game
+```gdscript
+get_lifes()
+```
+
+### register_character   
+Registers character with given name and file path in the game
+```gdscript
+register_character(name:String, path:String)
+```
+
+### register_world  
+Registers world with given name and file path in the game
+```gdscript
+register_world(name:String, path:String)
+```
+
+### remove_coins   
+Removes given as an argument anmount of coins
+```gdscript
+remove_coins(anmount:int)
+```
+
+### remove_lifes   
+Removes given as an argument anmount of lifes
+```gdscript
+remove_lifes(anmount:int)
+```
+
+### set_coins   
+Sets current anmount of coins
+```gdscript
+set_coins(anmount:int)
+```
+
+### set_lifes   
+Sets current anmount of lifes
+```gdscript
+set_lifes(anmount:int)
+```
