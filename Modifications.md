@@ -59,41 +59,5 @@ Also if you will leave the `PCK Files` field empty, godot will fill it while exp
 ### Main Script file - what's that?!
 This is script that's being executed by game after loading all .pick files of the modification.
 It has its own syntax with 2 MUST-HAVE functions. If you won't include them, mod will crash and game will do also. If you have those functions you can code that script as you want to
-```gdscript
-extends Node
-func add_characters():
-    FoxyAdventureSDK.Characters.register_character("chname")
-func add_stages():
-    FoxyAdventureSDK.Worlds.register_world("lel")
-```
 
-***
-
-### Main Script file syntax
-
-##### 1. Adding an new character to character's list in the game:
-
-`FoxyAdventureSDK.Characters.register_character("chname")` tells game to add file at: `res://Scenes/Characters/chname.tscn` to the characters list so the character will be able to be selected from menu while starting new game.
-
-That means, in modification's file tree you will need to really place the file **in the** `res://Scenes/Characters/` directory.
-
-Path has `res://Scenes/Characters/` prefix and argument in the `FoxyAdventureSDK.Characters.register_character()` must match base file name and it will be displayed as an character's name in the list while creating new save.
-
-**Note: If you will try to load save that uses character from the modification and you have that modification uninstalled or disabled, game will crash**
-
-    
-
-##### 2. Adding an new world to their list in the game:
-
-`FoxyAdventureSDK.Worlds.register_world("lel")` tells game to add file at: `res://Scenes/Stages/lel.tscn` to the stages list so the stage will be able to be selected from menu while starting new game, but you will be able to skip that and continue playing a new game.
-
-That means, in modification's file tree you will need to really place the file **in the** `res://Scenes/Stages/` directory.
-
-Path has `res://Scenes/Stages/` prefix and argument in the `FoxyAdventureSDK.Worlds.register_world()` must match base file name and it will be displayed as an stage's name in the list while selecting start-up world.
-
-**Note: If you will try to load save that was saved last time on stage from the modification and you have that modification uninstalled or disabled, game will crash**
-
-***
-
-### Examples
-Soon....
+For functions documentations and examples of their usage (e.g. how to add character or world, refer to [SDK](https://github.com/NewDEV-github/Foxy-Adventure/wiki/SDK)) documentation, please
