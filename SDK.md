@@ -2,6 +2,24 @@
 ## Downloading and installation
 Download newest version of SDK [there](https://github.com/NewDEV-github/Foxy-Adventure/archive/refs/heads/sdk.zip) and put it into the game.   
 It's as simple as It says
+## Initializing SDK
+For future use in a modification, and to load a modification, our SDK must be initialized in each script where it will be used,   
+also in the script that initiates the modification (aka `main_script_file`) if it will be used to create a modification.   
+This is what the function `init (init_flag:int)` is used for, the argument of which is the SDK initialization flag.   
+Initialization flags and their descriptions are listed in the table below
+```gdscript
+extends Node
+
+onready var sdk = FoxyAdventureSDK.new()
+
+func _ready():
+	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
+```
+### Initialization flags
+| Initialization flag | Description                                                                                    |
+|---------------------|------------------------------------------------------------------------------------------------|
+| INIT_NORMAL         | Initializes the SDK by default, with no debugger. Provides all the features of the SDK for use |
+| INIT_DEBUG          | Initializes the SDK with all avaliable functions and with debugger                             |
 # Examples
 ## Lifes
 ### 1. Getting lifes
@@ -141,6 +159,12 @@ get_coins()
 Returns current anmount of lifes in the game
 ```gdscript
 get_lifes()
+```
+
+### init   
+Initializes SDK with given init flag
+```gdscript
+init(init_flag:init)
 ```
 
 ### register_character   
