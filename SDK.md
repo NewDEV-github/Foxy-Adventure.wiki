@@ -136,17 +136,73 @@ func _ready():
 	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
 	sdk.register_character("name", "res://path/to/your/character") #character with name 'name' will be registered and game will load it from given path
 ```
+
+# Scenes
+### 1. Changing scene
+```gdscript
+extends Node
+
+onready var sdk = FoxyAdventureSDK.new()
+
+func _ready():
+	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
+	sdk.change_scene_to(sdk.SCENES.MAIN_MENU) # will change scene to main menu
+```
 # Functions
+
+### add_achievement (EXPERIMENTAL)
+Adds achievement to do in the game wich can be collected when given as an argument **variable**   
+has given as an argument **value**
+```gdscript
+add_achievement_requirement(name:String, variable:String, value)
+```
+
 ### add_coins   
 Adds given as an argument anmount of coins
 ```gdscript
 add_coins(anmount:int)
 ```
 
+### add_command   
+Adds command to in-games console
+```gdscript
+add_command(name, target, target_name=null)
+```
+
 ### add_lifes   
 Adds given as an argument anmount of lifes
 ```gdscript
 add_lifes(anmount:int)
+```
+
+### change_scene_to
+Changes scene to one of predefined scenes (see table below)
+```gdscript
+change_scene_to(scene:int)
+```
+Scene flags
+| Flag      | Description                |
+|-----------|----------------------------|
+| MAIN_MENU | Changes scene to Main Menu |
+| GAME_OVER | Changes scene to Game Over |
+| CREDITS   | Changes scene to Credits   |
+
+### get_current_character_instance   
+Returns instance of currently used character
+```gdscript
+get_current_character_instance()
+```
+
+### get_current_character_name   
+Returns name of the root node of currently used character
+```gdscript
+get_current_character_name()
+```
+
+### get_current_character_path   
+Returns path to the scene file of currently used character
+```gdscript
+get_current_character_path()
 ```
 
 ### get_coins   
@@ -159,6 +215,18 @@ get_coins()
 Returns current anmount of lifes in the game
 ```gdscript
 get_lifes()
+```
+
+### get_version
+Returns number of the SDK version as int.
+```gdscript
+get_version()
+```
+
+### get_version_string
+Returns number of the SDK version as String.
+```gdscript
+get_version_string()
 ```
 
 ### init   
@@ -191,10 +259,22 @@ Removes given as an argument anmount of lifes
 remove_lifes(anmount:int)
 ```
 
+### run_rpc
+Sets in-game status in Discord
+```gdscript
+run_rpc(stage:String, character:String)
+```
+
 ### set_coins   
 Sets current anmount of coins
 ```gdscript
 set_coins(anmount:int)
+```
+
+### set_current_character_path   
+Sets path to the scene file of currently used character
+```gdscript
+set_current_character_path(path:String)
 ```
 
 ### set_lifes   
