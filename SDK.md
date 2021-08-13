@@ -147,6 +147,8 @@ onready var sdk = FoxyAdventureSDK.new()
 func _ready():
 	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
 	sdk.change_scene_to(sdk.SCENES.MAIN_MENU) # will change scene to main menu
+        #or
+	sdk.change_scene_to("res://path/to/scene.tscn") #will change scene to given path
 ```
 # Functions
 
@@ -176,9 +178,9 @@ add_lifes(anmount:int)
 ```
 
 ### change_scene_to
-Changes scene to one of predefined scenes (see table below)
+Changes scene to one of predefined scenes (see table below) or to scene from given in argument path
 ```gdscript
-change_scene_to(scene:int)
+change_scene_to(scene:String)
 ```
 Scene flags
 | Flag      | Description                |
