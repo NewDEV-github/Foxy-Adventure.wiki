@@ -177,17 +177,42 @@ Adds given as an argument anmount of lifes
 add_lifes(anmount:int)
 ```
 
+### add_stage_to_list
+Adds stage to stages list with given path and stage name
+```gdscript
+add_stage_to_list(stage_path:String, stage_name:String)
+```
+
 ### change_scene_to
 Changes scene to one of predefined scenes (see table below) or to scene from given in argument path
 ```gdscript
 change_scene_to(scene:String)
 ```
 Scene flags
-| Flag      | Description                |
-|-----------|----------------------------|
-| MAIN_MENU | Changes scene to Main Menu |
-| GAME_OVER | Changes scene to Game Over |
-| CREDITS   | Changes scene to Credits   |
+| Flag      | Description                                 |
+|-----------|---------------------------------------------|
+| MAIN_MENU | Changes scene to Main Menu                  |
+| GAME_OVER | Changes scene to Game Over                  |
+| CREDITS   | Changes scene to Credits                    |
+| STAGE_1   | Changes scene to the 1st stage in the game  |
+| STAGE_2   | Changes scene to the 2nd stage in the game  |
+| STAGE_3   | Changes scene to the 3rd stage in the game  |
+| STAGE_4   | Changes scene to the 4th stage in the game  |
+| STAGE_5   | Changes scene to the 5th stage in the game  |
+| STAGE_6   | Changes scene to the last stage in the game |
+
+### change_stage
+Changes stage by given `id`
+```gdscript
+change_stage(id:String)
+```
+
+### change_stage_to_next
+Changes stage to next in stage list
+```gdscript
+change_stage_to_next()
+```
+
 
 ### get_current_character_instance   
 Returns instance of currently used character
@@ -261,6 +286,12 @@ Removes given as an argument anmount of lifes
 remove_lifes(anmount:int)
 ```
 
+### replace_stage_in_list
+Replaces stage in stage list at given `id`
+```gdscript
+replace_stage_in_list(id:String, stage_path:String, stage_name:String)
+```
+
 ### run_rpc
 Sets in-game status in Discord
 ```gdscript
@@ -283,4 +314,16 @@ set_current_character_path(path:String)
 Sets current anmount of lifes
 ```gdscript
 set_lifes(anmount:int)
+```
+
+### set_stage_list
+Sets new stage list from given dictionary
+```gdscript
+set_stage_list(list:Dictionary)
+```
+
+### set_stage_name
+Sets stage name for stage at given id
+```gdscript
+set_stage_name(id:String, stage_name:String)
 ```
