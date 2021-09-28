@@ -10,27 +10,23 @@ Initialization flags and their descriptions are listed in the table below
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
 ```
 ### Initialization flags
 | Initialization flag | Description                                                                                    |
 |---------------------|------------------------------------------------------------------------------------------------|
-| INIT_NORMAL         | Initializes the SDK by default, with no debugger. Provides all the features of the SDK for use |
-| INIT_DEBUG          | Initializes the SDK with all avaliable functions and with debugger                             |
+| 0                   | Initializes the SDK by default, with no debugger. Provides all the features of the SDK for use |
+| 1                   | Initializes the SDK with all avaliable functions and with debugger                             |
 # Examples
 ## Lifes
 ### 1. Getting lifes
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	var current_lifes = sdk.get_lifes() #get_lifes() returns anmount of lifes in the moment of game, when It was executed
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	var current_lifes = FoxyAdventureSDK.get_lifes() #get_lifes() returns anmount of lifes in the moment of game, when It was executed
         ptinr(str(current_lifes))
 ```
 
@@ -38,33 +34,27 @@ func _ready():
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.add_lifes(5) #adds 5 lives
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.add_lifes(5) #adds 5 lives
 ```
 
 ### 3. Removing lifes
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.remove_lifes(5) #removes 5 lives
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.remove_lifes(5) #removes 5 lives
 ```
 
 ### 4. Setting lifes
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.set_lifes(5) #sets anmount of lifes to 5
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.set_lifes(5) #sets anmount of lifes to 5
 ```
 
 ## Coins
@@ -72,11 +62,9 @@ func _ready():
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	var current_coins = sdk.get_coins() #get_lifes() returns anmout of coins in the moment of game, when It was executed
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	var current_coins = FoxyAdventureSDK.get_coins() #get_lifes() returns anmout of coins in the moment of game, when It was executed
         ptinr(str(current_coins))
 ```
 
@@ -84,33 +72,27 @@ func _ready():
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.add_coins(5) #adds 5 coins
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.add_coins(5) #adds 5 coins
 ```
 
 ### 3. Removing coins
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.remove_coins(5) #removes 5 coins
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.remove_coins(5) #removes 5 coins
 ```
 
 ### 4. Setting coins
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.set_coins(5) #sets anmount of coins to 5
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.set_coins(5) #sets anmount of coins to 5
 ```
 
 ## Worlds
@@ -118,11 +100,9 @@ func _ready():
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.register_world("name", "res://path/to/your/world") #world with name 'name' will be registered and game will load it from given path
+	FoxyAdventureSDK.init_sdk(1) #we need to initialize our SDK
+	FoxyAdventureSDK.register_world("name", "res://path/to/your/world") #world with name 'name' will be registered and game will load it from given path
 ```
 
 ## Characters
@@ -130,11 +110,9 @@ func _ready():
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.register_character("name", "res://path/to/your/character") #character with name 'name' will be registered and game will load it from given path
+	FoxyAdventureSDK.init_sdk(1) #we need to initialize our SDK
+	FoxyAdventureSDK.register_character("name", "res://path/to/your/character") #character with name 'name' will be registered and game will load it from given path
 ```
 
 # Scenes
@@ -142,33 +120,16 @@ func _ready():
 ```gdscript
 extends Node
 
-onready var sdk = FoxyAdventureSDK.new()
-
 func _ready():
-	sdk.init(sdk.INIT_FLAGS.INIT_DEBUG) #we need to initialize our SDK
-	sdk.change_scene_to(sdk.SCENES.MAIN_MENU) # will change scene to main menu
-        #or
-	sdk.change_scene_to("res://path/to/scene.tscn") #will change scene to given path
+	FoxyAdventureSDK.init_sdk(0) #we need to initialize our SDK
+	FoxyAdventureSDK.change_scene_to("res://path/to/scene.tscn") #will change scene to given path
 ```
 # Functions
-
-### add_achievement (EXPERIMENTAL)
-Adds achievement to do in the game wich can be collected when given as an argument **variable**   
-has given as an argument **value**
-```gdscript
-add_achievement_requirement(name:String, variable:String, value)
-```
 
 ### add_coins   
 Adds given as an argument anmount of coins
 ```gdscript
 add_coins(anmount:int)
-```
-
-### add_command   
-Adds command to in-games console
-```gdscript
-add_command(name, target, target_name=null)
 ```
 
 ### add_lifes   
@@ -184,22 +145,10 @@ add_stage_to_list(stage_path:String, stage_name:String)
 ```
 
 ### change_scene_to
-Changes scene to one of predefined scenes (see table below) or to scene from given in argument path
+Changes scene to scene from given in argument path
 ```gdscript
 change_scene_to(scene:String)
 ```
-Scene flags
-| Flag      | Description                                 |
-|-----------|---------------------------------------------|
-| MAIN_MENU | Changes scene to Main Menu                  |
-| GAME_OVER | Changes scene to Game Over                  |
-| CREDITS   | Changes scene to Credits                    |
-| STAGE_1   | Changes scene to the 1st stage in the game  |
-| STAGE_2   | Changes scene to the 2nd stage in the game  |
-| STAGE_3   | Changes scene to the 3rd stage in the game  |
-| STAGE_4   | Changes scene to the 4th stage in the game  |
-| STAGE_5   | Changes scene to the 5th stage in the game  |
-| STAGE_6   | Changes scene to the last stage in the game |
 
 ### change_stage
 Changes stage by given `id`
@@ -213,14 +162,13 @@ Changes stage to next in stage list
 change_stage_to_next()
 ```
 
-
-### get_current_character_instance   
+### get_current_character_instance* 
 Returns instance of currently used character
 ```gdscript
 get_current_character_instance()
 ```
 
-### get_current_character_name   
+### get_current_character_name*   
 Returns name of the root node of currently used character
 ```gdscript
 get_current_character_name()
@@ -256,10 +204,16 @@ Returns number of the SDK version as String.
 get_version_string()
 ```
 
-### init   
+### init*   
 Initializes SDK with given init flag
 ```gdscript
 init(init_flag:init)
+```
+
+### init_sdk   
+Initializes SDK with given init flag
+```gdscript
+init_sdk(init_flag:init)
 ```
 
 ### register_character   
@@ -292,7 +246,7 @@ Replaces stage in stage list at given `id`
 replace_stage_in_list(id:String, stage_path:String, stage_name:String)
 ```
 
-### run_rpc
+### run_rpc*
 Sets in-game status in Discord
 ```gdscript
 run_rpc(stage:String, character:String)
@@ -327,3 +281,8 @@ Sets stage name for stage at given id
 ```gdscript
 set_stage_name(id:String, stage_name:String)
 ```
+
+***
+
+## Depreactions
+(*) - Only in SDK version 106 and lower versions
