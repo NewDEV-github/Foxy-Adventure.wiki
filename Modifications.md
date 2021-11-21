@@ -2,15 +2,15 @@
 
 
 ### What's required to make modifications?
-You only need for now [Godot Engine](https://godotengine.org) and SDK (will be downloadable later).  
-There is also plugin that helps you with creating .cfg files for the game. More information is shown below.  
-[Download plugin here](https://github.com/NewDEV-github/FoxyAdventureModCreator/)
+You only need for now [Godot Engine](https://godotengine.org) and [SDK](https://github.com/NewDEV-github/Foxy-Adventure/tree/sdk).  
+There is also plugin that helps you with creating .cfg files for the game and it comes with the SDK as a Foxy Adventure Mod Creator. More information is shown below.  
+
 
 ***
 
 ### Exporting the modification
 In the Editor in opened project go to `Project` menu in Godot's context menu and select the `Export...` option.
-Now select any platform and click `Export PCK/ZIP` and save file with the .pck extension
+Now select any platform and cl ck `Export PCK/ZIP` and save file with the .pck extension
 If you don't have any platform just simply create one :3
 
 ***
@@ -64,4 +64,13 @@ func init_mod():
     pass #write code there
 ```
 
-For functions documentations and examples of their usage (e.g. how to add character or world, refer to [SDK](https://github.com/NewDEV-github/Foxy-Adventure/wiki/SDK)) documentation, please
+
+### Creating custom stages
+Well You can also create custom stages and append them to te game using the SDK.
+All you need to do is by refering to the [SDK documentation](https://github.com/NewDEV-github/Foxy-Adventure/wiki/SDK)   
+append path to your stage to the stage list inside the game.
+Foxy Adventure is always running stages by the stage list so you can modify basically everything with that.   
+For creating levels use [Godot Engine](https://godotengine.org)
+
+
+For functions documentations and examples of their usage (e.g. how to add character or world, refer to [SDK documentation](https://github.com/NewDEV-github/Foxy-Adventure/wiki/SDK)), please
