@@ -7,6 +7,9 @@ For future use in a modification, and to load a modification, our SDK must be in
 also in the script that initiates the modification (aka `main_script_file`) if it will be used to create a modification.   
 This is what the function `init (init_flag:int)` is used for, the argument of which is the SDK initialization flag.   
 Initialization flags and their descriptions are listed in the table below
+
+Dont't forget that SDK's `init_sdk` function returns some values after initialization process is finished   
+Take a look about them [there](#init_sdk-return-list)
 ```gdscript
 extends Node
 
@@ -18,6 +21,14 @@ func _ready():
 |---------------------|------------------------------------------------------------------------------------------------|
 | 0                   | Initializes the SDK by default, with no debugger. Provides all the features of the SDK for use |
 | 1                   | Initializes the SDK with all avaliable functions and with debugger                             |
+
+### `init_sdk` return list
+| Event                                 | Type   | Description                                                 | Value      |
+|---------------------------------------|--------|-------------------------------------------------------------|------------|
+| Core<br>Initialization successful     | String | SDK was initialized properly<br>everything should work good | "init"     |
+| Core<br>Initialization failed         | String | SDK wasn't initialized<br>anything won't work               | "n_init"   |
+| Debugger<br>Initialization successful | String | SDK is able to work with debugger                           | "init_d"   |
+| Debugger<br>Initialization failed     | String | SDK is able to work<br>even if this shit happen             | "n_init_d" |
 # Examples
 ## Lifes
 ### 1. Getting lifes
